@@ -121,14 +121,17 @@ python video_feature_extractor.py sample_video.mp4 --output features.json
 ## Output Format
 
 The tool outputs a JSON dictionary with the following structure:
+I have tested it  with a movie trailer : https://youtu.be/fJaAYcERf3Y
+The output looks like:
 
 ```json
 {
-  "shot_cuts": 15,
-  "average_motion": 2.345,
-  "text_present_ratio": 0.32,
-  "person_object_ratio": 0.67
+  "shot_cuts": 78,
+  "average_motion": 0.5735983848571777,
+  "text_present_ratio": 0.7676470588235295,
+  "person_object_ratio": 0.90527950310559
 }
+
 ```
 
 ### Output Fields
