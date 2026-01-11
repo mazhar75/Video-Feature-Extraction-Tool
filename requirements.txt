@@ -1,0 +1,16 @@
+# Video Feature Extraction Tool - Dependencies
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Text Detection and OCR
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Object Detection (YOLO)
+ultralytics>=8.0.0
+
+# Optional: For EAST text detector (can use OpenCV DNN module)
+# opencv-contrib-python>=4.8.0  # Uncomment if EAST DNN model is used separately
+
